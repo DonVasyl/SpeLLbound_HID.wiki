@@ -16,6 +16,11 @@ Supported controllers:
   * +5V power connection must be rearranged with a switch
   * original MasterSystem controller works
 
+Features:
+* Tested with many Host computer systems, no issues found
+* Tested with wide range of platform emulators
+* It talks with my ex-gilfriend's voice (she doesn't mind)
+
 Limitations:
 * Lenoardo-class Arduino board is required, based on MPU compatible with ATmega 32U4
 * Two full controler ports, refered as CD32_1 and _2, each contains seven programmable signal lines
@@ -23,4 +28,4 @@ Limitations:
 * All reported HID devices are listed by Host's operating system with same name: Arduino Micro
   * This is Arduino's limitation, there is no known way to change this behavior from sketch level
 
-The reference interface design is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It's designed specially to avoid PCB fabrication.
+The [[Reference Spellbound HID Interface]] is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It's designed specially to avoid PCB fabrication.
