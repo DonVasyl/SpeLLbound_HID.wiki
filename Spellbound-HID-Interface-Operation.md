@@ -1,0 +1,1 @@
+![Reference Spellbound HID Interface: front side.](https://github.com/DonVasyl/Spellbound_HID/raw/pictures/pictures/speaker.png)
