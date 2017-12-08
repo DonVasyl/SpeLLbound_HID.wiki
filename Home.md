@@ -22,7 +22,7 @@ Features:
 ***
 Limitations:
 * Lenoardo-class Arduino board is required, based on MPU compatible with ATmega32U4
-* Two full controler ports, refered as CD32_1 and _2, each contains seven programmable signal lines
+* There are two full controller ports, refered as CD32_1 and _2, each contains seven programmable signal lines
   * One of them (CD32_1) must be sacrificed to enable two Micro Genius/Dendy/Pegasus ports, refered as PEGASUS_1 and _2
 * All reported HID devices are listed by Host's operating system with same name: Arduino Micro
   * This is Arduino's limitation, there is no known way to change this behavior from sketch level
