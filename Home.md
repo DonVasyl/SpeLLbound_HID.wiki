@@ -19,7 +19,7 @@ Supported controllers:
 Features:
 * Tested with many Host computer systems, no issues found
 * Tested with wide range of platform emulators
-* It talks with my ex-gilfriend's voice (she doesn't mind)
+* It talks with my ex-girlfriend's voice (she doesn't mind)
 
 Limitations:
 * Lenoardo-class Arduino board is required, based on MPU compatible with ATmega 32U4
