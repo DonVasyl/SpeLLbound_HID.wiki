@@ -1,10 +1,9 @@
 ## Welcome to the Spellbound_HID wiki!
-
 ![Spellbound prototype interface.](https://github.com/DonVasyl/Spellbound_HID/raw/pictures/pictures/interface.png)
 
 This project maintains HID firmware for ATmega32U4-based boards with Arduino boot loader,
 that makes possible using original "retro" game controllers (or it's technically accurate clones) with modern computer systems - those with USB interfaces and Human Interface Device support.
-
+***
 Supported controllers:
 * Amiga CD32: SHIFT/CLK/DATA/D-Pad
   * both in extended parallel/serial mode and as a simple 2-button digital joystick
@@ -15,17 +14,17 @@ Supported controllers:
 * Sega MegaDrive: SELECT, A/B/C/START/D-Pad
   * +5V power connection must be rearranged with a switch
   * original MasterSystem controller works
-
+***
 Features:
 * Tested with many Host computer systems, no issues found
 * Tested with wide range of platform emulators
 * It talks with my ex-girlfriend's voice (she doesn't mind)
-
+***
 Limitations:
 * Lenoardo-class Arduino board is required, based on MPU compatible with ATmega 32U4
 * Two full controler ports, refered as CD32_1 and _2, each contains seven programmable signal lines
   * One of them (CD32_1) must be sacrificed to enable two Micro Genius/Dendy/Pegasus ports, refered as PEGASUS_1 and _2
 * All reported HID devices are listed by Host's operating system with same name: Arduino Micro
   * This is Arduino's limitation, there is no known way to change this behavior from sketch level
-
-The [[Reference Spellbound HID Interface]] is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It's designed specially to avoid PCB fabrication.
+***
+The [[Reference Spellbound HID Interface]] is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It is designed intentionally to avoid custom PCB fabrication.
