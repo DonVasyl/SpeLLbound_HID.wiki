@@ -21,7 +21,7 @@ Features:
 * It talks with my ex-girlfriend's voice (she doesn't mind)
 ***
 Limitations:
-* Lenoardo-class Arduino board is required, based on MPU compatible with ATmega 32U4
+* Lenoardo-class Arduino board is required, based on MPU compatible with ATmega32U4
 * Two full controler ports, refered as CD32_1 and _2, each contains seven programmable signal lines
   * One of them (CD32_1) must be sacrificed to enable two Micro Genius/Dendy/Pegasus ports, refered as PEGASUS_1 and _2
 * All reported HID devices are listed by Host's operating system with same name: Arduino Micro
