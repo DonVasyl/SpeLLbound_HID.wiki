@@ -7,11 +7,20 @@ which makes possible using original "retro" game controllers (or it's technicall
 
 Supported controllers:
 * Amiga CD32: SHIFT/CLK/DATA/D-Pad
-* * both in extended parallel/serial mode and as a simple 2-button digital joystick
+  * both in extended parallel/serial mode and as a simple 2-button digital joystick
 * Atari 7800: Red(Fire1)/Blue(Fire2)/D-Pad
-* * this includes all 1- or 2-button digital joysticks with female DE-9 plug
+  * this includes all 1- or 2-button digital joysticks with female DE-9 plug
 * Micro Genius/Dendy/Pegasus: CLK/STROBE/D0, A/B/SELECT/START/D-Pad
-* * yes, should also work with detached Famicom controllers
+  * yes, should also work with detached Famicom controllers
 * Sega MegaDrive: SELECT, A/B/C/START/D-Pad
-* * +5V power connection must be rearranged with a switch
-* * original MasterSystem controller works
+  * +5V power connection must be rearranged with a switch
+  * original MasterSystem controller works
+
+Limitations:
+* Lenoardo-class Arduino board is required, based on MPU compatible with ATmega 32U4
+* Two full controler ports, refered as CD32_1 and _2, each contains seven programmable signal lines
+  * One of them (CD32_1) must be sacrificed to enable two Micro Genius/Dendy/Pegasus ports, refered as PEGASUS_1 and _2
+* All reported HID devices are listed by Host's operating system with same name: Arduino Micro
+  * This is Arduino's limitation, there is no known way to change this behavior from sketch level
+
+The reference interface design is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It's designed specially to avoid PCB fabrication.
