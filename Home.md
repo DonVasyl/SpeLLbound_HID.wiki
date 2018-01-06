@@ -1,5 +1,5 @@
-## Welcome to the Spellbound_HID wiki!
-![Spellbound prototype interface.](https://github.com/DonVasyl/Spellbound_HID/raw/pictures/pictures/interface.png)
+## Welcome to the SpeLLbound_HID wiki!
+![Spellbound prototype interface.](https://github.com/DonVasyl/SpeLLbound_HID/raw/pictures/pictures/interface.png)
 
 This project maintains HID firmware for ATmega32U4-based boards with Arduino boot loader,
 that makes possible using original "retro" game controllers (or it's technically accurate clones) with modern computer systems - those equipped with USB interfaces and Human Interface Device support.
@@ -27,4 +27,4 @@ Limitations:
 * All reported HID devices are listed by Host's operating system with same name: Arduino Micro
   * This is Arduino's limitation, there is no known way to change this behavior from sketch level
 ***
-The [[Reference Spellbound HID Interface]] is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It is designed intentionally to avoid custom PCB fabrication.
+The [[Reference SpeLLbound HID Interface]] is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It is designed intentionally to avoid custom PCB fabrication.
