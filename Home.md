@@ -16,7 +16,7 @@ Supported controllers:
   * original MasterSystem controller works
 ***
 Features:
-* Tested with many Host computer systems, no issues found
+* Tested with many Host computer systems, no compatibility issues found (yet)
 * Tested with wide range of platform emulators
 * It talks with my ex-girlfriend's voice (she doesn't mind)
 ***
@@ -25,6 +25,6 @@ Limitations:
 * There are two full controller ports, refered as CD32_1 and _2, each contains seven programmable signal lines
   * One of them (CD32_1) must be sacrificed to enable two Micro Genius/Dendy/Pegasus ports, refered as PEGASUS_1 and _2
 * All reported HID devices are listed by Host's operating system with same name: Arduino Micro
-  * This is Arduino's limitation, there is no known way to change this behavior from sketch level
+  * This is Arduino's limitation, there is no known way to alter this behavior from sketch level
 ***
 The [[Reference SpeLLbound HID Interface]] is based on Pro Micro board, similar to [one designed by SparkFun](https://github.com/sparkfun/Pro_Micro). It is designed intentionally to avoid custom PCB fabrication.
